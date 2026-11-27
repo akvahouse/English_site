@@ -98,6 +98,17 @@ const CARDS = {
     ["🔌", "an electricity outage", "відключення світла", "Yesterday we had an electricity outage."],
     ["🐕", "bark at", "гавкати на (не bark to)", "My dog barks at loud noises."]
   ],
+  workroles: [
+    ["🎬", "a producer", "людина, яка планує проєкт і говорить із клієнтом", "A producer is a person who plans the project."],
+    ["💰", "a client", "той, хто платить команді за проєкт", "A client is a person who pays the team."],
+    ["🎨", "an art director", "вирішує, як виглядає реклама", "An art director decides how the ad looks."],
+    ["🐞", "a QA tester", "шукає баги й вузькі місця в продукті", "A QA tester is a worker whose job is to find bugs."],
+    ["📢", "a UA manager", "запускає рекламу й аналізує результат (user acquisition)", "A UA manager launches ads and studies the results."],
+    ["🗓️", "the day when…", "для дня — when, не that", "Friday is the day when we show new ads."],
+    ["🏠", "who I live with", "прийменник залишається в кінці", "The guy who I live with loves computer games."],
+    ["🙋", "who / whom", "who — завжди; whom — лише для додатка", "Max, who created the logo, is our lead artist."],
+    ["😤", "to spoil", "псувати; spoiled / spoilt", "He spoils everyone's day."]
+  ],
   relative: [
     ["🧑", "who", "людина (замінює he / she)", "Mario is a character who jumps on enemies."],
     ["🎮", "which / that", "річ, гра (замінює it)", "Tetris is a game that you can play on any device."],

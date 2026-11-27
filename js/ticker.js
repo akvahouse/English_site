@@ -121,7 +121,15 @@ const TICKER_ITEMS = [
   ["look after", "«приглядати» — доглядати за кимось", "👶"],
   ["there's no room for…", "нема куди втиснути", "🈳"],
   ["to be honest", "чесно кажучи, «між нами»", "🙊"],
-  ["a chest of drawers", "«скриня з шухлядами» — комод", "🗄️"]
+  ["a chest of drawers", "«скриня з шухлядами» — комод", "🗄️"],
+  ["the guy who I live with", "прийменник «їде» в кінець речення", "🏠"],
+  ["Friday is the day when…", "для дня — when, а не that", "🗓️"],
+  ["who, not whom", "who працює завжди, whom — лише інколи", "🙋"],
+  ["to spoil everyone's day", "зіпсувати всім настрій", "😤"],
+  ["a bottleneck", "«шийка пляшки» — вузьке місце в процесі", "🍾"],
+  ["a UA manager", "той, хто «приводить» нових гравців рекламою", "📢"],
+  ["is what you do when…", "дію пояснюємо через what, а не when", "🛠️"],
+  ["put responsibility on him", "«покласти» відповідальність на когось", "🎒"]
 ];
 
 (function () {
