@@ -109,6 +109,17 @@ const CARDS = {
     ["🙋", "who / whom", "who — завжди; whom — лише для додатка", "Max, who created the logo, is our lead artist."],
     ["😤", "to spoil", "псувати; spoiled / spoilt", "He spoils everyone's day."]
   ],
+  presentcont: [
+    ["⏱️", "right now", "прямо зараз → Present Continuous", "I am writing a report right now."],
+    ["📅", "these days", "останнім часом, тимчасовий період", "These days I am sleeping very little."],
+    ["📈", "getting higher and higher", "ситуація змінюється", "The prices are getting higher and higher."],
+    ["🎉", "a fixed plan", "домовлений план на майбутнє", "On Friday evening we are having our end-of-year party."],
+    ["🌍", "a fact → Present Simple", "факти й звички — без -ing", "The Earth goes around the Sun."],
+    ["👥", "plural → are", "neighbours, parents, people → are", "My parents are watching TV."],
+    ["🔁", "usually / always", "маркер звички → Present Simple", "My colleagues usually buy gifts in December."],
+    ["🛂", "whose + noun", "чий; після whose — іменник", "I met a tourist whose passport was lost."],
+    ["🏨", "This is + noun + where…", "час і місце — у кінці", "This is the last hotel where my parents stayed last summer."]
+  ],
   relative: [
     ["🧑", "who", "людина (замінює he / she)", "Mario is a character who jumps on enemies."],
     ["🎮", "which / that", "річ, гра (замінює it)", "Tetris is a game that you can play on any device."],

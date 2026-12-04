@@ -129,7 +129,15 @@ const TICKER_ITEMS = [
   ["a bottleneck", "«шийка пляшки» — вузьке місце в процесі", "🍾"],
   ["a UA manager", "той, хто «приводить» нових гравців рекламою", "📢"],
   ["is what you do when…", "дію пояснюємо через what, а не when", "🛠️"],
-  ["put responsibility on him", "«покласти» відповідальність на когось", "🎒"]
+  ["put responsibility on him", "«покласти» відповідальність на когось", "🎒"],
+  ["I am working right now", "be + -ing: am / is / are не губимо", "⏱️"],
+  ["the prices are getting higher", "ситуація змінюється — Continuous", "📈"],
+  ["these days I'm sleeping very little", "тимчасовий період життя", "😴"],
+  ["we're having a party on Friday", "домовлений план — теж Continuous", "🎉"],
+  ["the Earth goes around the Sun", "факт — тільки Present Simple", "🌍"],
+  ["whose passport", "whose = чий, а who's = who is", "🛂"],
+  ["which — never for people", "для людей — who або whose", "🙅"],
+  ["I always work on weekdays", "always — перед дієсловом, без -ing", "📌"]
 ];
 
 (function () {
