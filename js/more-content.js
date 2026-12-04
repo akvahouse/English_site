@@ -120,6 +120,17 @@ const CARDS = {
     ["🛂", "whose + noun", "чий; після whose — іменник", "I met a tourist whose passport was lost."],
     ["🏨", "This is + noun + where…", "час і місце — у кінці", "This is the last hotel where my parents stayed last summer."]
   ],
+  presentcont2: [
+    ["🗓️", "every year / on Saturdays", "повторюється → Present Simple", "My wife wraps all the gifts every year."],
+    ["⏱️", "this year / this Saturday", "цей період або один план → Continuous", "My sister isn't coming to our party this Saturday."],
+    ["🐕", "have = мати", "володіння → без -ing", "I have a dog."],
+    ["🚿", "am having", "have як дія: душ, вечеря, fun", "I am having a shower, I can't answer your call."],
+    ["🦷", "I'm seeing my dentist", "see = зустрітися за записом", "I'm seeing my dentist next month."],
+    ["🚫", "isn't / aren't + V-ing", "заперечення в Continuous", "It isn't snowing right now."],
+    ["❓", "Are you…? — Yes, I am.", "питання й коротка відповідь", "Are you working this weekend? — No, I'm not."],
+    ["👥", "nobody complains", "nobody — однина, тому -s", "The days are getting shorter, but nobody complains."],
+    ["🧦", "to stuff a stocking", "наповнити різдвяну панчоху подарунками", "I am stuffing my parents' stockings this year."]
+  ],
   relative: [
     ["🧑", "who", "людина (замінює he / she)", "Mario is a character who jumps on enemies."],
     ["🎮", "which / that", "річ, гра (замінює it)", "Tetris is a game that you can play on any device."],

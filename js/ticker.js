@@ -137,7 +137,11 @@ const TICKER_ITEMS = [
   ["the Earth goes around the Sun", "факт — тільки Present Simple", "🌍"],
   ["whose passport", "whose = чий, а who's = who is", "🛂"],
   ["which — never for people", "для людей — who або whose", "🙅"],
-  ["I always work on weekdays", "always — перед дієсловом, без -ing", "📌"]
+  ["I always work on weekdays", "always — перед дієсловом, без -ing", "📌"],
+  ["on Saturdays vs this Saturday", "щосуботи — Simple, цієї суботи — план, Continuous", "🗓️"],
+  ["I have a dog, I'm having fun", "мати — без -ing, переживати — можна -ing", "🐕"],
+  ["nobody complains", "nobody — однина, тому з -s", "🤐"],
+  ["to stuff a stocking", "напхати різдвяну панчоху подарунками", "🧦"]
 ];
 
 (function () {

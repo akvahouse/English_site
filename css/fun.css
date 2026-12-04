@@ -237,3 +237,9 @@ a.card:hover .card-art .art{transform:scale(1.06) rotate(-1deg)}
 @media (prefers-color-scheme:dark){
 .card:nth-child(16) .num{background:#33163b;color:#e3a0f0}
 }
+
+/* ---------- 17-та картка ---------- */
+.card:nth-child(17) .num{background:#f1f6dc;color:#5f6b10}
+@media (prefers-color-scheme:dark){
+.card:nth-child(17) .num{background:#2b3110;color:#cfe27a}
+}
