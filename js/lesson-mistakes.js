@@ -83,6 +83,7 @@ const mistakeRows = rows => `<table class="mtable"><tr><th>Як було</th><th
 
 LESSONS.push({
   id: "mistakes",
+  kind: "lab",
   title: "My Mistakes Lab",
   short: "My mistakes",
   subtitle: "Тренажер ваших типових помилок · вправи зі звуком",

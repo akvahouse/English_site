@@ -243,3 +243,16 @@ a.card:hover .card-art .art{transform:scale(1.06) rotate(-1deg)}
 @media (prefers-color-scheme:dark){
 .card:nth-child(17) .num{background:#2b3110;color:#cfe27a}
 }
+
+/* ---------- Тренажер помилок: окрема широка картка та пункт у меню ---------- */
+.lab-card{border-left:3px solid var(--c2);background:linear-gradient(110deg,color-mix(in srgb,var(--c2) 7%,var(--card)),var(--card) 55%)}
+.lab-body{display:flex;flex-direction:column;gap:13px;min-width:0}
+.lab-body .card-foot{margin-top:auto}
+.lab-card .num.lab-icon{background:#fff2df;color:#96621b;font-size:20px}
+a.lab-card:hover{box-shadow:0 14px 30px color-mix(in srgb,var(--c2) 18%,rgba(20,30,70,.12))}
+.sidebar .nav-label{margin:22px 0 6px 10px}
+@media(min-width:760px){.lab-card{display:grid;grid-template-columns:40% minmax(0,1fr);gap:28px;align-items:center}.lab-card .card-art{margin:-6px 0 -6px -6px}}
+@media (prefers-color-scheme:dark){
+.lab-card .num.lab-icon{background:#3a2c14;color:#f0b35a}
+.lab-card{background:linear-gradient(110deg,color-mix(in srgb,var(--c2) 9%,var(--card)),var(--card) 55%)}
+}

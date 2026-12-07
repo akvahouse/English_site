@@ -131,6 +131,17 @@ const CARDS = {
     ["👥", "nobody complains", "nobody — однина, тому -s", "The days are getting shorter, but nobody complains."],
     ["🧦", "to stuff a stocking", "наповнити різдвяну панчоху подарунками", "I am stuffing my parents' stockings this year."]
   ],
+  presentcont3: [
+    ["🧔 🚫 🔁 🎄", "don't usually + V", "usually у запереченні — між don't і дієсловом", "We don't usually spend New Year's Eve at home."],
+    ["🕗 🏪 🚪 🔑", "is opening soon", "ось-ось відчиниться — за розкладом", "It's 8:58 and the shop is opening soon."],
+    ["📈 🛒 🧺", "…, but people buy…", "два часи в одному реченні: зміна + факт", "The prices are getting higher and higher, but people buy what they need."],
+    ["⛽ 📉 💸", "getting cheaper", "дешевшає — ситуація змінюється", "Petrol is getting cheaper these days."],
+    ["🧑‍💻 📱 🛠️", "I'm developing an app", "розробляю в цей період → Continuous", "Right now, I'm developing an iOS app for supervisors."],
+    ["📱 🎞️ ✅", "the app shows", "призначення програми — факт → Simple", "The app shows supervisors what each artist is working on."],
+    ["📜 🕰️ 💾", "obsolete", "застарілий, більше не використовується", "My degree was related to some obsolete technology."],
+    ["💡 ❌ 🏢", "a power outage", "відключення світла", "There's a power outage, so we have no electricity right now."],
+    ["🤝 🧑 🧑", "a mutual friend", "спільний друг", "A mutual friend helped him switch from being a waiter to QA."]
+  ],
   relative: [
     ["🧑", "who", "людина (замінює he / she)", "Mario is a character who jumps on enemies."],
     ["🎮", "which / that", "річ, гра (замінює it)", "Tetris is a game that you can play on any device."],

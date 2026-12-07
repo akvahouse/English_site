@@ -24,22 +24,29 @@ function shuffleOptions(q) {
   return { ...q, options: idx.map(k => q.options[k]), answer: idx.indexOf(q.answer), no: Array.isArray(q.no) ? idx.map(k => q.no[k]) : q.no };
 }
 
+// Курс — звичайні уроки; тренажери (kind: "lab") показуємо окремо
+const COURSE = LESSONS.filter(l => l.kind !== "lab");
+const LABS = LESSONS.filter(l => l.kind === "lab");
+const badge = r => `<span class="badge ${r ? "done" : ""}">${r ? Math.round(r.best / r.total * 100) + "% · " + r.best + " / " + r.total : "До вивчення"}</span>`;
+
 function updateOverall() {
   const p = load();
-  const done = LESSONS.filter(l => p[l.id]).length;
-  document.getElementById("overall").textContent = `Пройдено тестів: ${done}/${LESSONS.length}`;
+  const done = COURSE.filter(l => p[l.id]).length;
+  document.getElementById("overall").textContent = `Пройдено тестів: ${done}/${COURSE.length}`;
 }
 
 function home() {
   const p = load();
-  const next = LESSONS.find(l => !p[l.id]) || LESSONS[0];
-  app.innerHTML = `<div class="eyebrow">ENGLISH · PERSONAL NOTEBOOK</div><div class="home-head"><div><h1>Мої уроки англійської</h1><p class="lead">Усе, що вивчаємо, — в одному місці.<br>Повертайся до тем і закріплюй знання на практиці.</p></div><span class="course-count">${LESSONS.length} тем курсу</span></div>
+  const next = COURSE.find(l => !p[l.id]) || COURSE[0];
+  app.innerHTML = `<div class="eyebrow">ENGLISH · PERSONAL NOTEBOOK</div><div class="home-head"><div><h1>Мої уроки англійської</h1><p class="lead">Усе, що вивчаємо, — в одному місці.<br>Повертайся до тем і закріплюй знання на практиці.</p></div><span class="course-count">${COURSE.length} тем курсу</span></div>
   <section class="continue"><div><div class="eyebrow">ТВІЙ НАСТУПНИЙ КРОК</div><h2>${esc(next.title)}</h2><p>${esc(next.subtitle)}</p></div><a class="btn" href="#/lesson/${next.id}">Відкрити урок</a></section>
-  <div class="section-heading"><h2>Програма навчання</h2><span>${LESSONS.reduce((n,l)=>n+l.versions.reduce((m,v)=>m+v.quiz.length,0),0)} завдань у ${LESSONS.reduce((n,l)=>n+l.versions.length,0)} варіантах тестів</span></div>
-  <div class="grid">${LESSONS.map((l, i) => {
+  <div class="section-heading"><h2>Програма навчання</h2><span>${COURSE.reduce((n,l)=>n+l.versions.reduce((m,v)=>m+v.quiz.length,0),0)} завдань у ${COURSE.reduce((n,l)=>n+l.versions.length,0)} варіантах тестів</span></div>
+  <div class="grid">${COURSE.map((l, i) => {
     const r = p[l.id];
-    return `<a class="card" style="--i:${i}" href="#/lesson/${l.id}"><div class="card-art">${ART[l.id]}</div><div class="card-meta"><div class="num">${String(i + 1).padStart(2, "0")}</div><span>${l.versions.length} варіантів тесту</span></div><h3>${esc(l.title)}</h3><p><b>${esc(l.subtitle)}</b></p><p>${esc(l.summary)}</p><div class="card-foot"><span>Відкрити урок</span><span class="badge ${r ? "done" : ""}">${r ? Math.round(r.best / r.total * 100) + "% · " + r.best + " / " + r.total : "До вивчення"}</span></div></a>`;
+    return `<a class="card" style="--i:${i}" href="#/lesson/${l.id}"><div class="card-art">${ART[l.id]}</div><div class="card-meta"><div class="num">${String(i + 1).padStart(2, "0")}</div><span>${l.versions.length} варіантів тесту</span></div><h3>${esc(l.title)}</h3><p><b>${esc(l.subtitle)}</b></p><p>${esc(l.summary)}</p><div class="card-foot"><span>Відкрити урок</span>${badge(r)}</div></a>`;
   }).join("")}</div>
+  ${LABS.length ? `<div class="section-heading"><h2>Тренажер помилок</h2><span>Окремо від програми · вправи на твої типові помилки</span></div>
+  ${LABS.map(l => `<a class="card lab-card" href="#/lesson/${l.id}"><div class="card-art">${ART[l.id]}</div><div class="lab-body"><div class="card-meta"><div class="num lab-icon" aria-hidden="true">🎯</div><span>${l.versions.length} варіантів тесту</span></div><h3>${esc(l.title)}</h3><p><b>${esc(l.subtitle)}</b></p><p>${esc(l.summary)}</p><div class="card-foot"><span>Тренуватися</span>${badge(p[l.id])}</div></div></a>`).join("")}` : ""}
   <div class="reset-row"><button type="button" class="reset-btn">↺ Скинути результати</button></div>`;
 }
 
@@ -176,7 +183,8 @@ function route() {
   if (reduceMotion()) document.querySelectorAll("svg.art").forEach(s => s.pauseAnimations && s.pauseAnimations());
 }
 window.addEventListener("hashchange", route);
-document.getElementById("lesson-nav").innerHTML = LESSONS.map((l,i)=>`<a href="#/lesson/${l.id}"><span>${String(i + 1).padStart(2, "0")}</span>${esc(l.short || l.title)}</a>`).join("");
+document.getElementById("lesson-nav").innerHTML = COURSE.map((l,i)=>`<a href="#/lesson/${l.id}"><span>${String(i + 1).padStart(2, "0")}</span>${esc(l.short || l.title)}</a>`).join("")
+  + (LABS.length ? `<div class="eyebrow nav-label">ТРЕНАЖЕР</div>` + LABS.map(l => `<a href="#/lesson/${l.id}"><span aria-hidden="true">🎯</span>${esc(l.short || l.title)}</a>`).join("") : "");
 updateOverall();
 route();
 

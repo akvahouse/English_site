@@ -141,7 +141,19 @@ const TICKER_ITEMS = [
   ["on Saturdays vs this Saturday", "щосуботи — Simple, цієї суботи — план, Continuous", "🗓️"],
   ["I have a dog, I'm having fun", "мати — без -ing, переживати — можна -ing", "🐕"],
   ["nobody complains", "nobody — однина, тому з -s", "🤐"],
-  ["to stuff a stocking", "напхати різдвяну панчоху подарунками", "🧦"]
+  ["to stuff a stocking", "напхати різдвяну панчоху подарунками", "🧦"],
+  ["don't usually", "«зазвичай не» — usually ховається між don't і дієсловом", "🔁"],
+  ["opening soon", "ось-ось відчинять двері", "🏪"],
+  ["more and more expensive", "дорожчає й дорожчає, як ліфт угору", "💸"],
+  ["getting cheaper", "дешевшає потроху", "⛽"],
+  ["a power outage", "«світло вимкнули» — немає електрики", "🔌"],
+  ["a gas leak", "газ «тікає» з труби", "👃"],
+  ["we're used to it", "звикли, вже не дивує", "🤷"],
+  ["obsolete", "«з музею» — давно не використовується", "🕰️"],
+  ["not related to", "«не з тієї опери» — не пов'язано з…", "🔗"],
+  ["a waste of time", "час «на вітер»", "⌛"],
+  ["to keep up with", "встигати, не відставати від…", "🏃"],
+  ["a mutual friend", "спільний друг, якого знаєте обидва", "🤝"]
 ];
 
 (function () {
