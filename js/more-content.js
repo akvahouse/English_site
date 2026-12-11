@@ -142,6 +142,17 @@ const CARDS = {
     ["💡 ❌ 🏢", "a power outage", "відключення світла", "There's a power outage, so we have no electricity right now."],
     ["🤝 🧑 🧑", "a mutual friend", "спільний друг", "A mutual friend helped him switch from being a waiter to QA."]
   ],
+  presentcont4: [
+    ["🙅 🔗 🧲", "not is clingy", "not ніколи не стоїть сам: don't, doesn't, isn't, aren't, I'm not", "My manager doesn't ask for reports."],
+    ["🙋 1️⃣ 🚪", "I leave · he leaves", "-s лише для he / she / it", "Normally, I leave the office at five."],
+    ["🧠 💬 🌴", "I think…", "думаю, вважаю — це моя думка", "I think Bali is overrated."],
+    ["🤔 🎁 💸", "I'm thinking about…", "обмірковую — процес, мозок працює", "I'm thinking about the presents for my family."],
+    ["👩 ✈️ 🧳", "She's always travelling", "always + -ing: постійно, незвично часто або дратує", "My mom is always travelling — she's never at home!"],
+    ["📅 🤝 📝", "I'm having my review on…", "домовленість із датою → Continuous", "On 26 December, I'm having my annual performance review."],
+    ["👨 👩 💍", "a stepmom", "мачуха — нова дружина тата", "So, I'm doing my mom's, my dad's and my stepmom's."],
+    ["📝 🎁 ✅", "a wish list", "список бажаних подарунків", "Getting presents is nice when people follow your wish list."],
+    ["⌚ 🙅 🪙", "a superstition", "забобон, прикмета", "There's a superstition: you shouldn't give a watch as a present."]
+  ],
   relative: [
     ["🧑", "who", "людина (замінює he / she)", "Mario is a character who jumps on enemies."],
     ["🎮", "which / that", "річ, гра (замінює it)", "Tetris is a game that you can play on any device."],

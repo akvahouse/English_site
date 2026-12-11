@@ -179,7 +179,7 @@ QTYPES.dictate = (q, box, finish, { esc, norm }) => {
     <div class="actions"><button class="btn" id="chk">Перевірити</button></div>`;
   soundBar(q, box);
   const inp = box.querySelector("#inp"), chk = box.querySelector("#chk");
-  const strip = s => norm(s).replace(/[.,!?;:]/g, "").replace(/s+/g, " ").trim();
+  const strip = s => norm(s).replace(/[.,!?;:]/g, "").replace(/\s+/g, " ").trim();
   let done = false;
   const check = () => {
     if (done || !inp.value.trim()) return; done = true;

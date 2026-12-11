@@ -153,7 +153,19 @@ const TICKER_ITEMS = [
   ["not related to", "«не з тієї опери» — не пов'язано з…", "🔗"],
   ["a waste of time", "час «на вітер»", "⌛"],
   ["to keep up with", "встигати, не відставати від…", "🏃"],
-  ["a mutual friend", "спільний друг, якого знаєте обидва", "🤝"]
+  ["a mutual friend", "спільний друг, якого знаєте обидва", "🤝"],
+  ["not is clingy", "not — «прилипала», завжди з don't, isn't…", "🧲"],
+  ["I'm not + -ing", "amn't не буває — кажемо I'm not", "🙅"],
+  ["I leave, he leaves", "-s тільки для he / she / it", "1️⃣"],
+  ["I think", "«я вважаю» — думка, без -ing", "💭"],
+  ["I'm thinking about", "обмірковую, мозок працює", "🤔"],
+  ["I'm loving it", "лише слоган McDonald's — love без -ing", "🍔"],
+  ["she's always travelling", "постійно в дорозі — always + -ing", "🧳"],
+  ["a wish list", "список бажаних подарунків", "📝"],
+  ["giving or getting", "дарувати чи отримувати подарунки", "🎁"],
+  ["a stepmom", "мачуха — нова дружина тата", "👩"],
+  ["punctual", "пунктуальний, завжди вчасно", "⏰"],
+  ["connected speech", "злите мовлення: puttin' in, doin'", "🔗"]
 ];
 
 (function () {
