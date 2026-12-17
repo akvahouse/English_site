@@ -153,6 +153,28 @@ const CARDS = {
     ["📝 🎁 ✅", "a wish list", "список бажаних подарунків", "Getting presents is nice when people follow your wish list."],
     ["⌚ 🙅 🪙", "a superstition", "забобон, прикмета", "There's a superstition: you shouldn't give a watch as a present."]
   ],
+  holidaytalk: [
+    ["📉 🙂 🤷", "lower your expectations", "знизити очікування, «опустити планку»", "If you don't want to be disappointed, lower your expectations."],
+    ["🔑 🏠 🧳", "a landlord · a tenant", "той, хто здає житло · той, хто його орендує", "Many landlords lowered their requirements for new tenants."],
+    ["🎄 ✨ 🥰", "feel the holiday spirit", "відчувати святковий настрій", "Decorations help me feel the holiday spirit."],
+    ["🎁 🙅 🤷", "I don't expect any presents", "не розраховую на подарунки (expect, не wait)", "I want to give some presents, but I don't expect any."],
+    ["🔨 📍 🎯", "hit the nail on the head", "влучити в яблучко, саме те, що треба", "The perfume wasn't on my friend's list, but I hit the nail on the head."],
+    ["🎮 🤩 📖", "I'm interested · it's interesting", "-ed — що я відчуваю, -ing — яка річ; завжди з be", "It's a story that is interesting to play."],
+    ["🛏️ 🧺 🛋️", "a duvet · a blanket", "ковдра · плед (на диван, на пікнік)", "Take a blanket for the picnic."],
+    ["📄 ✂️ 😢", "tear – tore – torn", "рвати — порвав — порваний", "He accidentally tore my favourite blanket."],
+    ["📖 🔀 🏔️", "a plot · scenery", "сюжет · краєвид (не сценарій!)", "The game has a strong plot and beautiful scenery."]
+  ],
+  presentcont5: [
+    ["📅 🔁 🎄", "Usually…, but this year I'm not…", "звичка → Simple, цього року → Continuous", "Usually, I have an office party, but this year I'm not attending it."],
+    ["👩 😞 🚫", "isn't happy", "be + прикметник — це не Continuous", "His wife isn't happy."],
+    ["❌ 🔀 ✅", "isn't coming, не doesn't coming", "не змішуйте Simple і Continuous", "My sister isn't coming to the party."],
+    ["🎄 🙅 🙅", "…either", "«теж» у запереченні — замість too", "I'm not buying a big Christmas tree this year either."],
+    ["📦 ⚖️ 🏋️", "heavy stuff weighs more", "важкі речі важать більше; gh не вимовляємо", "Heavy stuff weighs more than other things."],
+    ["🔄 😩 🔄", "a vicious circle", "замкнуте, порочне коло", "No energy, no rest, no energy again — it's a vicious circle."],
+    ["⚡ 🤷", "it depends on…", "залежить від… (тільки з on)", "It depends on how much energy you have."],
+    ["🎓 🙋", "to attend", "бути присутнім на події й брати участь", "If you attend a lecture, you listen carefully and take part."],
+    ["🎉 🎈", "to throw a party", "влаштувати вечірку", "They aren't throwing a party this year."]
+  ],
   relative: [
     ["🧑", "who", "людина (замінює he / she)", "Mario is a character who jumps on enemies."],
     ["🎮", "which / that", "річ, гра (замінює it)", "Tetris is a game that you can play on any device."],
