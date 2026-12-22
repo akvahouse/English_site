@@ -163,5 +163,11 @@ const ART = (() => {
     <text x="200" y="148" text-anchor="middle" class="s-text s">aren't buy ✗ · doesn't coming ✗ · either</text>
     <g class="float"><text x="44" y="194" font-size="30">🎄</text></g><g class="float d2"><text x="140" y="196" font-size="30">📦</text></g><g class="float d3"><text x="236" y="194" font-size="30">🏔️</text></g><g class="float"><text x="320" y="196" font-size="30">🙅</text></g>`);
 
-  return { trial, tobe1, tobe2, presimple, chunks, beordo, negatives, questions, questions2, relative, relative2, jobs, lookwatch, workroles, presentcont, presentcont2, presentcont3, presentcont4, holidaytalk, presentcont5, mistakes };
+  const presentcont6 = wrap("Present Simple чи Continuous: два питання", `
+    <g class="pulse d1"><rect x="24" y="34" width="352" height="42" rx="16" class="s-c1"/><text x="200" y="61" text-anchor="middle" class="s-text w" font-size="15">Is there an action?</text></g>
+    <g class="float d2"><rect x="62" y="88" width="276" height="34" rx="14" class="s-c3"/><text x="200" y="110" text-anchor="middle" class="s-text w" font-size="14">do you do? ≠ are you doing?</text></g>
+    <text x="200" y="148" text-anchor="middle" class="s-text s">rule → Simple · process → Continuous</text>
+    <g class="float"><text x="44" y="194" font-size="30">❓</text></g><g class="float d2"><text x="140" y="196" font-size="30">🕞</text></g><g class="float d3"><text x="236" y="194" font-size="30">🛏️</text></g><g class="float"><text x="320" y="196" font-size="30">📚</text></g>`);
+
+  return { trial, tobe1, tobe2, presimple, chunks, beordo, negatives, questions, questions2, relative, relative2, jobs, lookwatch, workroles, presentcont, presentcont2, presentcont3, presentcont4, holidaytalk, presentcont5, presentcont6, mistakes };
 })();

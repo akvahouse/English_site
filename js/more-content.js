@@ -175,6 +175,17 @@ const CARDS = {
     ["🎓 🙋", "to attend", "бути присутнім на події й брати участь", "If you attend a lecture, you listen carefully and take part."],
     ["🎉 🎈", "to throw a party", "влаштувати вечірку", "They aren't throwing a party this year."]
   ],
+  presentcont6: [
+    ["❓ ⚡ 🤔", "Is there an action?", "немає дії → am / is / are; правило → Simple; процес → Continuous", "I'm tired. I work every day. I'm working right now."],
+    ["🕞 🔁 📏", "at this time ≠ at the moment", "о цій годині (правило) ≠ просто зараз (процес)", "As a rule, he works at this time."],
+    ["💼 🤝 💬", "What do you do?", "питання про роботу, а не «що ти робиш зараз?»", "What do you do? — I teach English."],
+    ["🏢 🎄 🔓", "doesn't close / isn't closing", "ніколи (правило) / лише цього року", "Our office doesn't close for the holidays."],
+    ["👩 👩 👩", "a woman → women", "жінка → жінки: /ˈwʊmən/ → /ˈwɪmɪn/", "The women are waiting outside."],
+    ["🛏️ 😴 🌙", "bed, not bad", "ліжко — з e, поганий — з a", "The kids are already in bed."],
+    ["👉 📖 😮‍💨", "make yourself do something", "змусити себе щось зробити — без to", "I can't make myself finish this book."],
+    ["📱 🧲 👀", "to steal attention", "красти, перетягувати увагу", "Games steal our time and attention."],
+    ["🎭 🌦️ 🤷", "in the mood for…", "у настрої для чогось", "I'm not in the mood for reading tonight."]
+  ],
   relative: [
     ["🧑", "who", "людина (замінює he / she)", "Mario is a character who jumps on enemies."],
     ["🎮", "which / that", "річ, гра (замінює it)", "Tetris is a game that you can play on any device."],
